@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iram Naaz | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8ff;
+    color: #243047;
+}
+
+header {
+    background: #102b50;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #65c8ff;
+}
+
+.hero {
+    min-height: 480px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    background: linear-gradient(135deg, #102b50, #1768a5);
+    color: white;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #65d1ff;
+}
+
+.hero p {
+    line-height: 1.8;
+    color: #e1edff;
+}
+
+button {
+    margin-top: 25px;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #65d1ff;
+    color: #102b50;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.profile {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background: #e3f4ff;
+    color: #1768a5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+    font-weight: bold;
+    border: 7px solid #65d1ff;
+    margin: auto;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #14558c;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.9;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px #163b5c15;
+    border-bottom: 4px solid #2586c5;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    color: #14558c;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+.skill {
+    text-align: center;
+    background: #e5f2ff;
+    padding: 20px;
+    border-radius: 12px;
+    color: #14558c;
+    font-weight: bold;
+}
+
+.contact {
+    text-align: center;
+    background: #e7f3ff;
+}
+
+footer {
+    background: #102b50;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero {
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .profile {
+        width: 150px;
+        height: 150px;
+        font-size: 50px;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">IN.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-text">
+        <p>WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Iram Naaz</span></h1>
+        <h3>B.Tech Computer Science Student</h3>
+        <p>
+            Passionate about technology, programming
+            and learning new skills. Exploring the world
+            of web development one project at a time.
+        </p>
+        <button onclick="document.getElementById('about').scrollIntoView()">
+            Explore My Portfolio
+        </button>
+    </div>
+
+    <div class="profile">IN</div>
+</div>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            Hello! I'm Iram Naaz, a B.Tech student interested
+            in computer science and web development.
+            I am a quick learner who enjoys exploring
+            new technologies, improving technical skills
+            and gaining practical experience through projects.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">My Education</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Bachelor of Technology</h3>
+            <p>Computer Science and Engineering</p>
+            <p>Trinity College of Engineering and Technology</p>
+            <p>Currently pursuing 2nd Year</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="cards">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Python Basics</div>
+        <div class="skill">Java Basics</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Communication</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A responsive website introducing my
+                education, skills and projects using
+                HTML and CSS.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Quantum Learning Platform</h3>
+            <p>
+                An educational project idea to make
+                quantum computing concepts easier
+                to understand through interactive learning.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Thank you for visiting my portfolio!</p>
+    <p>I'm always interested in learning and connecting.</p>
+    <button onclick="alert('Thank you for visiting my portfolio!')">
+        Say Hello
+    </button>
+</section>
+
+<footer>
+    <p>© 2026 Iram Naaz | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
